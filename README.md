@@ -1,4 +1,4 @@
-# old-hotel
+# hotel-old
 
 Old, unmaintained project. No longer developed.
 
